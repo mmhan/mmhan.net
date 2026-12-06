@@ -64,8 +64,8 @@ markdown_extensions:
   - md_in_html               # Required for parsing Markdown inside HTML
   - attr_list                # Required for 'markdown="1"' in HTML blocks
   - pymdownx.emoji:          # Support for :emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
   - pymdownx.magiclink       # Auto-link URLs
 
 # Navigation Structure
