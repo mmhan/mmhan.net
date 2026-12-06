@@ -38,6 +38,9 @@ theme:
     - content.code.copy      # "Copy" button on code blocks
     - toc.follow             # Table of contents follows scroll
 
+extra_css:
+  - stylesheets/extra.css
+
 # Plugins are the magic here
 plugins:
   - social
