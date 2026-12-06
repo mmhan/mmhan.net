@@ -6,23 +6,30 @@ hide:
 
 # Hello, I'm Mike Myat Min Han
 
-I am a Software Engineer based in the UK, currently building **AI Interview Agents** at **Indeed**. 
+I am a Staff Software Engineer based in the UK, building **AI Interview Agents** at **Indeed**.
 
-This space serves as an evolving **Digital Garden** and **Link Log**—a work-in-progress repository for my engineering notes, technical deep dives, and curated links.
+This space is my **Digital Garden** and **Link Log**: notes on how I decide what to build, what to hand to an
+agent, and what to keep from it.
 
 ---
 
 ## ⚡ What I'm Working On
 
-### 👨‍💻 Professional Focus
-* **Settling into Python:** After years with other stacks, I have transitioned to Python and am deep-diving into the Python ecosystem, specifically around **AI Agents**.
-* **Engineering Philosophy:** I advocate for "clean code as long-term velocity." I'm currently exploring patterns to reduce friction between rapid feature delivery and technical debt.
-* **AI Integration:** Experimenting with LLMs for practical engineering workflows (and trying to determine when *not* to use them).
+* **AI agents, with fences:** Building agents for work, and running a few on my own life, with the permissions,
+  reviews and audit trails that make them safe to trust.
+* **Engineering Philosophy:** I advocate for "clean code as long-term velocity." I'm exploring how to keep quality
+  when code is cheap to produce.
+* **Python:** After years of Ruby, Python is my daily driver, especially around **AI Agents**.
 
-### 🧪 The Lab
+---
 
-- **`voyager`** My homelab to learn more about `k8s` and `docker`.
-- **`hubble-l`** My ubuntu box for local LLMs and other experiments.
+## ✍️ What I Write About
+
+- **Agents with fences:** Running AI agents on real work and real life: what they may do, what they may not, and
+  how I check.
+- **Judgment when code is cheap:** Reviewing, proving and pacing software when an agent writes much of it. Book
+  notes live here too.
+- **Field notes:** Short how-tos from my own setup: Python, Linux, homelab and local models.
 
 ---
 
@@ -35,7 +42,7 @@ My content is split into two streams:
 -   __`/var/log/`__
     
     ---
-    My personal blog. Quick links, thoughts, and debugging notes. Updated as frequently as I can.
+    Essays and field notes, newest first.
 
     [:arrow_right: View the Log](log/index.md)
 
@@ -56,6 +63,12 @@ When I'm not working, I am:
 * ⚽ Suffering/Celebrating as an **Arsenal** fan.
 * 🎮 Playing various games on [PS5](https://profile.playstation.com/digiorama) or [Steam](https://steamcommunity.com/id/mmhan/)
 * 📚 Growing my [goodreads library](https://www.goodreads.com/user/show/6297425-mike-han)
+
+---
+
+## 📬 Say Hello
+
+The easiest way to reach me is a direct message on [Bluesky](https://bsky.app/profile/mmhan.net).
 
 ---
 
